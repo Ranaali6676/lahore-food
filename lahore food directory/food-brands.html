@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Brands — Lahore Food Directory</title>
+  <meta name="description" content="Explore Lahore's most beloved food brands — from Shan Foods to Gourmet Bakers." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <div class="navbar__logo-icon">🍽️</div>
+        <div class="navbar__logo-text">
+          Lahore Food Directory
+          <span>Pakistan's Food Capital</span>
+        </div>
+      </a>
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="food-brands.html">Food Brands</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="food-companies.html">Food Companies</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="navbar__menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <p class="hero__eyebrow" style="display:inline-flex; margin-bottom:16px;">🛒 Brands & Chains</p>
+    <h1 class="page-hero__title">Lahore's <span>Food Brands</span></h1>
+    <p class="page-hero__subtitle">
+      From iconic spice companies to beloved bakery chains — the brands that define Lahori taste.
+    </p>
+  </section>
+
+  <!-- SEARCH & FILTER -->
+  <div class="search-section">
+    <div class="search-section__inner">
+      <div class="search-bar">
+        <span class="search-bar__icon">🔍</span>
+        <input
+          type="text"
+          class="search-bar__input"
+          id="searchInput"
+          placeholder="Search brands by name, type, category…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="filter-chips">
+        <button class="filter-chip active" data-filter="All">All</button>
+        <button class="filter-chip" data-filter="Poultry &amp; Frozen Foods">Poultry &amp; Frozen</button>
+        <button class="filter-chip" data-filter="Beverages &amp; Foods">Beverages</button>
+        <button class="filter-chip" data-filter="Bakery &amp; FMCG">Bakery</button>
+        <button class="filter-chip" data-filter="Spices &amp; Masala">Spices</button>
+        <button class="filter-chip" data-filter="International Fast Food">International</button>
+        <button class="filter-chip" data-filter="Pakistani Fast Food Chain">Local Chain</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARDS SECTION -->
+  <section class="cards-section">
+    <div class="container">
+      <p class="results-meta" id="resultsCount"></p>
+      <div class="no-results" id="noResults">
+        <div class="no-results__icon">🛒</div>
+        <div class="no-results__title">No Brands Found</div>
+        <div class="no-results__desc">Try a different search term or category filter.</div>
+      </div>
+      <div class="cards-grid" id="cardsGrid"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-name">🍽️ Lahore Food Directory</div>
+          <p class="footer__brand-desc">Your complete guide to Lahore's amazing food scene.</p>
+          <div class="footer__contact-row"><span class="icon">📍</span> Lahore, Punjab, Pakistan</div>
+          <div class="footer__contact-row"><span class="icon">📧</span> info@lahorefooddirectory.pk</div>
+        </div>
+        <div>
+          <div class="footer__col-title">Quick Links</div>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="food-brands.html">Food Brands</a></li>
+            <li><a href="food-companies.html">Food Companies</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Brand Types</div>
+          <ul class="footer__links">
+            <li><a href="#">Spices &amp; Masala</a></li>
+            <li><a href="#">Bakery &amp; Snacks</a></li>
+            <li><a href="#">Poultry &amp; Meat</a></li>
+            <li><a href="#">Beverages</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Contact Us</div>
+          <ul class="footer__links">
+            <li><a href="contact.html">Submit a Brand</a></li>
+            <li><a href="contact.html">Report an Error</a></li>
+            <li><a href="contact.html">Advertise</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 Lahore Food Directory. All rights reserved.</span>
+        <span>Made with ❤️ in Lahore 🇵🇰</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MAP MODAL -->
+  <div class="modal-overlay" id="mapModal">
+    <div class="modal">
+      <div class="modal__header">
+        <h3 class="modal__title" id="mapModalTitle">Location</h3>
+        <button class="modal__close" onclick="closeMapModal()">✕</button>
+      </div>
+      <iframe class="modal__map" id="mapIframe" src="" allowfullscreen loading="lazy"></iframe>
+    </div>
+  </div>
+
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">↑</button>
+
+  <script src="js/data.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      initSearchAndFilter(window.FOOD_BRANDS, buildCard, '#cardsGrid');
+    });
+  </script>
+</body>
+</html>

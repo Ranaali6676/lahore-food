@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Lahore Food Directory</title>
+  <meta name="description" content="Contact the Lahore Food Directory team. Submit listings, report errors, or just say hello." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <div class="navbar__logo-icon">🍽️</div>
+        <div class="navbar__logo-text">
+          Lahore Food Directory
+          <span>Pakistan's Food Capital</span>
+        </div>
+      </a>
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="food-brands.html">Food Brands</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="food-companies.html">Food Companies</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="navbar__menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <p class="hero__eyebrow" style="display:inline-flex; margin-bottom:16px;">✉️ Get in Touch</p>
+    <h1 class="page-hero__title">Contact <span>Us</span></h1>
+    <p class="page-hero__subtitle">
+      Submit a new listing, report an error, or just say hello. We'd love to hear from you.
+    </p>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Left: Contact Info -->
+        <div>
+          <h2 class="contact-info__title">Let's Talk Food 🍛</h2>
+          <p class="contact-info__desc">
+            Whether you want to add your restaurant to our directory, correct an address,
+            suggest a new category, or collaborate with us — we're always open.
+          </p>
+
+          <div class="contact-item">
+            <div class="contact-item__icon">📍</div>
+            <div>
+              <div class="contact-item__label">Our Location</div>
+              <div class="contact-item__value">Lahore, Punjab, Pakistan</div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item__icon">📧</div>
+            <div>
+              <div class="contact-item__label">Email</div>
+              <div class="contact-item__value">info@lahorefooddirectory.pk</div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item__icon">📞</div>
+            <div>
+              <div class="contact-item__label">Phone</div>
+              <div class="contact-item__value">+92-300-000-0000</div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item__icon">🕐</div>
+            <div>
+              <div class="contact-item__label">Response Time</div>
+              <div class="contact-item__value">We reply within 24–48 hours</div>
+            </div>
+          </div>
+
+          <!-- Quick Action Cards -->
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:32px;">
+            <div style="background:var(--color-tag-bg); border-radius:var(--radius-md); padding:18px; text-align:center; border:1px solid var(--color-border);">
+              <div style="font-size:1.5rem; margin-bottom:8px;">➕</div>
+              <div style="font-size:0.8rem; font-weight:700; color:var(--color-charcoal);">Add a Listing</div>
+              <div style="font-size:0.75rem; color:var(--color-muted); margin-top:4px;">Submit your restaurant or brand</div>
+            </div>
+            <div style="background:var(--color-tag-bg); border-radius:var(--radius-md); padding:18px; text-align:center; border:1px solid var(--color-border);">
+              <div style="font-size:1.5rem; margin-bottom:8px;">⚠️</div>
+              <div style="font-size:0.8rem; font-weight:700; color:var(--color-charcoal);">Report an Error</div>
+              <div style="font-size:0.75rem; color:var(--color-muted); margin-top:4px;">Help us keep data accurate</div>
+            </div>
+            <div style="background:var(--color-tag-bg); border-radius:var(--radius-md); padding:18px; text-align:center; border:1px solid var(--color-border);">
+              <div style="font-size:1.5rem; margin-bottom:8px;">🤝</div>
+              <div style="font-size:0.8rem; font-weight:700; color:var(--color-charcoal);">Partner With Us</div>
+              <div style="font-size:0.75rem; color:var(--color-muted); margin-top:4px;">Advertising & collaborations</div>
+            </div>
+            <div style="background:var(--color-tag-bg); border-radius:var(--radius-md); padding:18px; text-align:center; border:1px solid var(--color-border);">
+              <div style="font-size:1.5rem; margin-bottom:8px;">⭐</div>
+              <div style="font-size:0.8rem; font-weight:700; color:var(--color-charcoal);">Leave a Review</div>
+              <div style="font-size:0.75rem; color:var(--color-muted); margin-top:4px;">Share your dining experience</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Contact Form -->
+        <div class="contact-form">
+          <h3 class="contact-form__title">Send Us a Message</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Ahmed" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Raza" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="ahmed@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+92-300-000-0000" />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select id="subject" name="subject" required>
+                <option value="">— Select a reason —</option>
+                <option value="add-listing">Add a New Listing</option>
+                <option value="report-error">Report an Error</option>
+                <option value="partnership">Partnership / Advertising</option>
+                <option value="review">Leave a Review</option>
+                <option value="feedback">General Feedback</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="restaurantName">Restaurant / Brand Name (if applicable)</label>
+              <input type="text" id="restaurantName" name="restaurantName" placeholder="e.g. My Restaurant Name" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="5"
+                placeholder="Tell us what you'd like to share, correct, or ask about…"
+                required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary"
+              style="width:100%; justify-content:center; font-size:0.95rem; padding:13px 24px;">
+              Send Message ✉️
+            </button>
+
+            <p style="font-size:0.78rem; color:var(--color-muted); text-align:center; margin-top:12px;">
+              We typically reply within 24–48 hours. Your details are kept private.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-name">🍽️ Lahore Food Directory</div>
+          <p class="footer__brand-desc">Your complete guide to Lahore's amazing food scene.</p>
+          <div class="footer__contact-row"><span class="icon">📍</span> Lahore, Punjab, Pakistan</div>
+          <div class="footer__contact-row"><span class="icon">📧</span> info@lahorefooddirectory.pk</div>
+        </div>
+        <div>
+          <div class="footer__col-title">Quick Links</div>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="food-brands.html">Food Brands</a></li>
+            <li><a href="food-companies.html">Food Companies</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Categories</div>
+          <ul class="footer__links">
+            <li><a href="restaurants.html">Pakistani Cuisine</a></li>
+            <li><a href="restaurants.html">Fine Dining</a></li>
+            <li><a href="restaurants.html">Street Food</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Help</div>
+          <ul class="footer__links">
+            <li><a href="contact.html">Submit a Listing</a></li>
+            <li><a href="contact.html">Report an Error</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 Lahore Food Directory. All rights reserved.</span>
+        <span>Made with ❤️ in Lahore 🇵🇰</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">↑</button>
+
+  <script src="js/data.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

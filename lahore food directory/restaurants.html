@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurants — Lahore Food Directory</title>
+  <meta name="description" content="Discover the best restaurants in Lahore — from fine dining havelis to legendary street food." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION BAR ========== -->
+  <nav class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <div class="navbar__logo-icon">🍽️</div>
+        <div class="navbar__logo-text">
+          Lahore Food Directory
+          <span>Pakistan's Food Capital</span>
+        </div>
+      </a>
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="food-brands.html">Food Brands</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="food-companies.html">Food Companies</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="navbar__menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <p class="hero__eyebrow" style="display:inline-flex; margin-bottom:16px;">🍜 All Restaurants</p>
+    <h1 class="page-hero__title">Lahore's Best <span>Restaurants</span></h1>
+    <p class="page-hero__subtitle">
+      From Walled City havelis to modern rooftop dining — find your next favourite meal.
+    </p>
+  </section>
+
+  <!-- ========== SEARCH & FILTER ========== -->
+  <div class="search-section">
+    <div class="search-section__inner">
+      <div class="search-bar">
+        <span class="search-bar__icon">🔍</span>
+        <input
+          type="text"
+          class="search-bar__input"
+          id="searchInput"
+          placeholder="Search restaurants by name, cuisine, area…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="filter-chips">
+        <button class="filter-chip active" data-filter="All">All</button>
+        <button class="filter-chip" data-filter="Pakistani">Pakistani</button>
+        <button class="filter-chip" data-filter="Fine Dining">Fine Dining</button>
+        <button class="filter-chip" data-filter="Continental">Continental</button>
+        <button class="filter-chip" data-filter="Café">Café</button>
+        <button class="filter-chip" data-filter="Street Food">Street Food</button>
+        <button class="filter-chip" data-filter="BBQ">BBQ</button>
+        <button class="filter-chip" data-filter="Rooftop">Rooftop</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== RESULTS META ========== -->
+  <section class="cards-section">
+    <div class="container">
+      <p class="results-meta" id="resultsCount"></p>
+
+      <!-- No results message (hidden by default) -->
+      <div class="no-results" id="noResults">
+        <div class="no-results__icon">🍽️</div>
+        <div class="no-results__title">No Restaurants Found</div>
+        <div class="no-results__desc">Try a different search term or category filter.</div>
+      </div>
+
+      <!-- Cards rendered by JavaScript -->
+      <div class="cards-grid" id="cardsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-name">🍽️ Lahore Food Directory</div>
+          <p class="footer__brand-desc">Your complete guide to Lahore's amazing food scene.</p>
+          <div class="footer__contact-row"><span class="icon">📍</span> Lahore, Punjab, Pakistan</div>
+          <div class="footer__contact-row"><span class="icon">📧</span> info@lahorefooddirectory.pk</div>
+        </div>
+        <div>
+          <div class="footer__col-title">Quick Links</div>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="food-brands.html">Food Brands</a></li>
+            <li><a href="food-companies.html">Food Companies</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Categories</div>
+          <ul class="footer__links">
+            <li><a href="#">Pakistani Cuisine</a></li>
+            <li><a href="#">Fine Dining</a></li>
+            <li><a href="#">Cafés & Coffee</a></li>
+            <li><a href="#">Street Food</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Popular Areas</div>
+          <ul class="footer__links">
+            <li><a href="#">Gulberg</a></li>
+            <li><a href="#">Walled City</a></li>
+            <li><a href="#">DHA</a></li>
+            <li><a href="#">MM Alam Road</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 Lahore Food Directory. All rights reserved.</span>
+        <span>Made with ❤️ in Lahore 🇵🇰</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MAP MODAL -->
+  <div class="modal-overlay" id="mapModal">
+    <div class="modal">
+      <div class="modal__header">
+        <h3 class="modal__title" id="mapModalTitle">Location</h3>
+        <button class="modal__close" onclick="closeMapModal()">✕</button>
+      </div>
+      <iframe class="modal__map" id="mapIframe" src="" allowfullscreen loading="lazy"></iframe>
+    </div>
+  </div>
+
+  <!-- SCROLL TO TOP -->
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">↑</button>
+
+  <!-- SCRIPTS -->
+  <script src="js/data.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Initialize search and filter with restaurant data
+    
+document.addEventListener('DOMContentLoaded', async function () {
+
+  try {
+
+    const response = await fetch(
+      'http://localhost:5000/restaurants'
+    );
+
+    const restaurants = await response.json();
+
+    initSearchAndFilter(
+      restaurants,
+      buildCard,
+      '#cardsGrid'
+    );
+
+  } catch (error) {
+
+    console.error('Failed to load restaurants:', error);
+
+  }
+
+});
+</script>
+  </script>
+</body>
+</html>
